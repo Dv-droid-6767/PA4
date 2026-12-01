@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café Hot coffee | Inicio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-cup-hot-fill text-success"></i> Hot coffee</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="contactos.html">Contactos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="container-fluid p-0">
+    <div id="carruselInicio" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Primera imagen"></button>
+        <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="1" aria-label="Segunda imagen"></button>
+        <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="2" aria-label="Tercera imagen"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="img/historia_banner.jpg" class="d-block w-100 imagen-carrusel" alt="Taza de café de Hot coffee">
+          <div class="carousel-caption">
+            <h1 class="display-5 fw-bold">Café con historia</h1>
+            <p class="lead">Sabores peruanos que acompañan tus mejores momentos.</p>
+            <a href="contactos.html" class="btn btn-success">Visítanos</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="img/calidad.jpg" class="d-block w-100 imagen-carrusel" alt="Granos de café seleccionados">
+          <div class="carousel-caption">
+            <h2 class="display-5 fw-bold">Origen y calidad</h2>
+            <p class="lead">Seleccionamos café de productores locales.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="img/hecho_con_amor.jpg" class="d-block w-100 imagen-carrusel" alt="Café preparado artesanalmente">
+          <div class="carousel-caption">
+            <h2 class="display-5 fw-bold">Hecho con dedicación</h2>
+            <p class="lead">Cada taza tiene un toque especial.</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carruselInicio" data-bs-slide="prev" aria-label="Anterior">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carruselInicio" data-bs-slide="next" aria-label="Siguiente">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="container py-5 text-center">
+      <p class="text-success text-uppercase fw-bold mb-2">Bienvenidos</p>
+      <h2 class="fw-bold">Un momento para disfrutar</h2>
+      <p class="lead text-secondary mx-auto texto-intro">En Café Hot coffee encontrarás café peruano, productos frescos y un ambiente cálido para compartir.</p>
+      <a href="nosotros.html" class="btn btn-outline-success">Conoce nuestra historia</a>
+    </section>
+
+    <section class="container pb-5">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Favoritos de la casa</h2>
+        <p class="text-secondary">Descubre algunas de nuestras especialidades.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/espresso.jpg" class="card-img-top img-fluid producto-img" alt="Espresso clásico">
+            <div class="card-body text-center">
+              <h3 class="h5 fw-bold">Espresso clásico</h3>
+              <p class="card-text text-secondary">Café intenso con aroma y sabor equilibrado.</p>
+              <p class="fw-bold text-success">S/ 8.00</p>
+              <a href="contactos.html" class="btn btn-primary">Más información</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/capuchino.jpg" class="card-img-top img-fluid producto-img" alt="Capuccino cremoso">
+            <div class="card-body text-center">
+              <h3 class="h5 fw-bold">Capuccino cremoso</h3>
+              <p class="card-text text-secondary">Espresso con leche y una suave capa de espuma.</p>
+              <p class="fw-bold text-success">S/ 12.00</p>
+              <a href="contactos.html" class="btn btn-primary">Más información</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/filtrado.jpg" class="card-img-top img-fluid producto-img" alt="Café filtrado">
+            <div class="card-body text-center">
+              <h3 class="h5 fw-bold">Filtrado de origen</h3>
+              <p class="card-text text-secondary">Preparación artesanal para apreciar cada nota.</p>
+              <p class="fw-bold text-success">S/ 10.00</p>
+              <a href="contactos.html" class="btn btn-primary">Más información</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer text-center py-3">
+    <div class="container"><small>© 2026 Café Hot coffee — Todos los derechos reservados.</small></div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
